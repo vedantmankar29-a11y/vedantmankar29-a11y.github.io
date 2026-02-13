@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vedant Mankar | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">VM.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><button id="theme-toggle" class="btn-secondary">☀️ Light Mode</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-content">
+            <div class="hero-text hidden-element">
+                <p class="greeting">Hello, I'm</p>
+                <h1>Vedant Mankar</h1>
+                <h2 class="role">E&CE Undergraduate & Developer</h2>
+                <p class="hero-desc">Blending engineering logic with creative web solutions. Co-Founder of Draw Five.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn-primary">View My Work</a>
+                    <a href="resume.pdf" download class="btn-secondary">Download Resume</a>
+                </div>
+            </div>
+            <div class="hero-image hidden-element">
+                <img src="profile.jpeg" alt="Vedant Mankar" class="profile-pic">
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container hidden-element">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>Born in Jabalpur, MP, I am currently in my Third Year of B.Tech Electrical and Computer Engineering (E&CE) at MIT-WPU, Pune, maintaining an <strong>8.5 CGPA</strong>.</p>
+                <p><strong>Career Objective:</strong> To leverage my background in electrical and computer engineering alongside full-stack development skills (C++, Python, Flask, SQL) to build scalable, high-impact digital solutions, while continuing to grow my entrepreneurial ventures.</p>
+                <p>Beyond the screen and circuits, I am a classically trained musician holding a diploma in Synthesizer and Guitar. I am also deeply passionate about competitive strategy, whether that's analyzing cricket pitches or competing in eSports arenas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section bg-darker">
+        <div class="container">
+            <h2 class="section-title hidden-element">Featured Projects</h2>
+            <div class="grid">
+                <div class="card hidden-element">
+                    <div class="project-img-placeholder">Banking System Architecture</div>
+                    <div class="card-content">
+                        <h3>Secure Banking System</h3>
+                        <p class="tech-stack">Python | Flask | HTML | SQL</p>
+                        <p>A comprehensive banking management architecture designed to handle secure transactions, user authentication, and robust database management.</p>
+                        <a href="https://vedantmankar29.pythonanywhere.com" target="_blank" class="card-link">View Live Website &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="card hidden-element">
+                    <div class="project-img-placeholder">Esports Bracket UI</div>
+                    <div class="card-content">
+                        <h3>Tournament Management Platform</h3>
+                        <p class="tech-stack">Web Dev | Event Management</p>
+                        <p>Organized a major Pune-level eSports tournament with ~100 players, developing the official platform for team registrations and scheduling.</p>
+                        <a href="https://liquipedia.net/valorant/MIT_Aarohan_Valorant_Cup_2025" target="_blank" class="card-link">View Liquipedia Page &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section">
+        <div class="container hidden-element">
+            <h2 class="section-title">Leadership & Experience</h2>
+            <div class="experience-list">
+                <div class="exp-item">
+                    <h3>Co-Founder</h3>
+                    <p class="exp-company"><a href="http://drawfive.in" target="_blank">Draw Five</a></p>
+                    <p>Driving operational strategy, business growth, and technical execution for a modern enterprise.</p>
+                </div>
+
+                <div class="exp-item">
+                    <h3>Founder & Director</h3>
+                    <p class="exp-company">4 P.M. Music Band</p>
+                    <p>Direct performances, manage compositions, and coordinate team logistics. <strong>Two-time Triangle Trophy Winner</strong> in the MIT-WPU Departmental Music Competition.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-darker">
+        <div class="container hidden-element">
+            <h2 class="section-title text-center">Get In Touch</h2>
+            <p class="contact-desc text-center">Currently open for collaborative projects and new opportunities.</p>
+            
+            <div class="contact-layout">
+                <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+                    
+                    <input type="hidden" name="access_key" value="3c112290-3c52-4367-a1d1-a73066db3681">
+                    <input type="hidden" name="subject" value="New Message from Vedant's Portfolio">
+
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe">
+                        <small class="error-msg"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com">
+                        <small class="error-msg"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Let's build something..."></textarea>
+                        <small class="error-msg"></small>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+
+                <div class="contact-links text-center" style="margin-top: 3rem;">
+                    <a href="mailto:vedantmankar29@gmail.com" class="contact-item">vedantmankar29@gmail.com</a>
+                    <a href="https://www.linkedin.com/in/vedantmankar29" target="_blank" class="contact-item">LinkedIn</a>
+                    <a href="http://drawfive.in" target="_blank" class="contact-item">drawfive.in</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Vedant Mankar. Built with intent.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
